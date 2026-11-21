@@ -44,4 +44,4 @@ for _ in range(t):
     if not found:
         print("NO")
 
-# problem link --> https://codeforces.com/problemset/problem/1380/A
+# Codeforces problem link --> https://codeforces.com/problemset/problem/1380/A
