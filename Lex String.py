@@ -25,4 +25,4 @@ for _ in range(t):
 
     print("".join(ans))
 
-# problem link --> https://codeforces.com/problemset/problem/1689/A
+# Codeforces problem link --> https://codeforces.com/problemset/problem/1689/A
