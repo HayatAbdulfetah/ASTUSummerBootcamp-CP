@@ -13,4 +13,4 @@ for x in b:
 
     print(dorm + 1, x - total)
 
-# CodeForces problem link --> https://codeforces.com/problemset/problem/978/C
+# Codeforces problem link --> https://codeforces.com/problemset/problem/978/C
