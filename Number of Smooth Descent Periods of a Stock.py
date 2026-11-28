@@ -8,6 +8,7 @@ class Solution:
                 length += 1
             else:
                 length = 1
+                
             ans += length
 
         return ans
