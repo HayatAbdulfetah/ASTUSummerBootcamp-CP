@@ -5,4 +5,5 @@ class Solution:
             if nums[slow] != nums[fast]:
                 slow += 1
                 nums[slow] = nums[fast]
+                
         return slow + 1
