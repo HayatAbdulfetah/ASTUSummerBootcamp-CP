@@ -15,4 +15,4 @@ for _ in range(t):
 
     print(*ans)
   
-# problem link --> https://codeforces.com/problemset/problem/2232/B
+# Codeforces problem link --> https://codeforces.com/problemset/problem/2232/B
