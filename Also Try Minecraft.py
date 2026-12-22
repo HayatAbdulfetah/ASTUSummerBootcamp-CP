@@ -19,4 +19,4 @@ for _ in range(m):
     else:
         print(reverse[t] - reverse[s])
 
-# problem link --> https://codeforces.com/problemset/problem/1709/B
+# Codeforces problem link --> https://codeforces.com/problemset/problem/1709/B
